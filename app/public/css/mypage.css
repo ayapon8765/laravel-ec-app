@@ -1,0 +1,50 @@
+/* ===== マイ出品一覧 カードデザイン ===== */
+
+.item-card {
+    border: none;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,.08);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  
+  .item-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(0,0,0,.15);
+  }
+  
+  /* 商品画像 */
+  .item-image {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+  }
+  
+  /* 商品名 */
+  .card-title {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  /* 価格 */
+  .item-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2563eb;
+  }
+  
+  /* いいね */
+  .item-like {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255,255,255,.9);
+    border-radius: 20px;
+    padding: 4px 8px;
+  }
+  
+  .item-card {
+    position: relative;
+  }
+  
